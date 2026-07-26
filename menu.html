@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinner | The Whale</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">W</span><span>The Whale</span></a>
+    <button class="menu-button">Menu</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a class="active" href="menu.html">Dinner</a>
+      <a href="contact.html">Contact</a>
+      <a class="open-reservation" href="#">Reservations</a>
+      <a class="order-link" href="menu.html">Order Now</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="eyebrow">Menus</div>
+  <h1>Dinner</h1>
+  <p>A polished neighborhood menu built for sharing, cocktails and a night out in Logan Square.</p>
+</section>
+
+<main class="menu-section">
+  <section class="menu-category">
+    <h2>To Start</h2>
+    <div class="menu-grid">
+      <article class="menu-item"><div class="item-top"><h3>Truffle Fries</h3><span class="price">$12</span></div><p>parmesan, herbs, truffle aioli</p></article>
+      <article class="menu-item"><div class="item-top"><h3>Crispy Calamari</h3><span class="price">$17</span></div><p>lemon, cherry peppers, spicy remoulade</p></article>
+      <article class="menu-item"><div class="item-top"><h3>Whale Sliders</h3><span class="price">$16</span></div><p>beef, cheddar, pickles, house sauce</p></article>
+      <article class="menu-item"><div class="item-top"><h3>Tuna Tartare</h3><span class="price">$19</span></div><p>avocado, sesame, crispy wonton</p></article>
+    </div>
+  </section>
+
+  <section class="menu-category">
+    <h2>Mains</h2>
+    <div class="menu-grid">
+      <article class="menu-item"><div class="item-top"><h3>The Whale Burger</h3><span class="price">$21</span></div><p>double patty, american cheese, caramelized onion, special sauce</p></article>
+      <article class="menu-item"><div class="item-top"><h3>Roasted Salmon</h3><span class="price">$29</span></div><p>seasonal vegetables, herb butter, lemon</p></article>
+      <article class="menu-item"><div class="item-top"><h3>Steak Frites</h3><span class="price">$34</span></div><p>grilled steak, fries, peppercorn sauce</p></article>
+      <article class="menu-item"><div class="item-top"><h3>Chicken Milanese</h3><span class="price">$26</span></div><p>arugula, tomato, parmesan, lemon</p></article>
+    </div>
+  </section>
+
+  <section class="menu-category">
+    <h2>Sweets</h2>
+    <div class="menu-grid">
+      <article class="menu-item"><div class="item-top"><h3>Chocolate Cake</h3><span class="price">$12</span></div><p>dark chocolate, whipped cream</p></article>
+      <article class="menu-item"><div class="item-top"><h3>Cheesecake</h3><span class="price">$11</span></div><p>seasonal fruit, cookie crust</p></article>
+    </div>
+  </section>
+</main>
+
+<section class="split">
+  <div class="split-image" style="background-image:url('images/whale-interior.svg')"></div>
+  <div class="split-copy dark"><div class="eyebrow">Plan your night</div><h2 class="section-title">Dinner at The Whale</h2><p>Reserve a table or stop in for bar seating and cocktails.</p><div><a class="btn open-reservation" href="#">Make a Reservation</a></div></div>
+</section>
+
+<footer class="site-footer"><div class="footer-brand">THE WHALE</div><p>2427 N. MILWAUKEE AVE. | CHICAGO, IL | (773) 825-2900</p></footer>
+
+<div class="modal" id="reservationModal"><div class="modal-box"><button class="close-modal" aria-label="Close">×</button><h2>Make a Reservation</h2><form class="reserve-form" id="reserveForm"><label class="full">Name<input id="guestName" type="text" required></label><label>Guests<select required><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label><label>Date<input type="date" required></label><label class="full">Time<select required><option>5:00 PM</option><option>6:30 PM</option><option>8:00 PM</option><option>9:30 PM</option></select></label><button class="btn full" type="submit">Request Table</button></form><div class="form-message" id="reserveMessage"></div></div></div>
+<script src="js/script.js"></script>
+</body>
+</html>

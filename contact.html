@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | The Whale</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">W</span><span>The Whale</span></a>
+    <button class="menu-button">Menu</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Dinner</a>
+      <a class="active" href="contact.html">Contact</a>
+      <a class="open-reservation" href="#">Reservations</a>
+      <a class="order-link" href="menu.html">Order Now</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="eyebrow">Visit Us</div>
+  <h1>Contact Us</h1>
+</section>
+
+<main class="contact-wrap">
+  <section class="contact-block">
+    <h2>Hours & Information</h2>
+    <h3>Business Hours</h3>
+    <p>Monday – Thursday: 5pm – 11pm<br>Friday: 3pm – 12am<br>Saturday: 10am – 12am<br>Sunday: 10am – 11pm</p>
+    <h3>Happy Hour</h3>
+    <p>Monday – Friday: 5pm – 7pm<br>Sunday: 4pm – 8pm</p>
+    <h3>Kitchen Hours</h3>
+    <p>Regular Menu: Sunday – Thursday, open – 10pm<br>Brunch Menu: Saturday & Sunday, 10am – 4pm</p>
+    <h3>Location</h3>
+    <p>2427 N. Milwaukee Ave.<br>Chicago, IL<br>(773) 825-2900</p>
+    <div class="button-row" style="justify-content:flex-start"><a class="btn" href="https://maps.google.com/?q=2427+N+Milwaukee+Ave+Chicago+IL" target="_blank">Get Directions</a><a class="btn open-reservation" href="#">Reserve</a></div>
+  </section>
+  <div class="contact-photo" aria-label="The Whale inspired bar interior"></div>
+</main>
+
+<section class="newsletter">
+  <h2>Stay In The Know</h2>
+  <p>Receive news and updates right in your inbox.</p>
+  <form class="newsletter-form" id="newsletterForm"><input type="email" placeholder="Email Address" required><button type="submit">Subscribe</button></form>
+  <div class="form-message" id="newsletterMessage"></div>
+</section>
+
+<footer class="site-footer"><div class="footer-brand">THE WHALE</div><p>2427 N. MILWAUKEE AVE. | CHICAGO, IL | (773) 825-2900</p></footer>
+
+<div class="modal" id="reservationModal"><div class="modal-box"><button class="close-modal" aria-label="Close">×</button><h2>Make a Reservation</h2><form class="reserve-form" id="reserveForm"><label class="full">Name<input id="guestName" type="text" required></label><label>Guests<select required><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label><label>Date<input type="date" required></label><label class="full">Time<select required><option>5:00 PM</option><option>6:30 PM</option><option>8:00 PM</option><option>9:30 PM</option></select></label><button class="btn full" type="submit">Request Table</button></form><div class="form-message" id="reserveMessage"></div></div></div>
+<script src="js/script.js"></script>
+</body>
+</html>

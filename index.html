@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Whale | Chicago</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">W</span><span>The Whale</span></a>
+    <button class="menu-button">Menu</button>
+    <nav class="nav-links">
+      <a class="active" href="index.html">Home</a>
+      <a href="menu.html">Dinner</a>
+      <a href="contact.html">Contact</a>
+      <a class="open-reservation" href="#">Reservations</a>
+      <a class="order-link" href="menu.html">Order Now</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <div class="eyebrow">Logan Square • Chicago</div>
+      <h1>THE WHALE</h1>
+      <p class="subhead">Big tastes. Bold drinks. A little luck.</p>
+      <div class="button-row">
+        <a class="btn open-reservation" href="#">Make a Reservation</a>
+        <a class="btn outline" href="menu.html">View Dinner Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="split">
+    <div class="split-image" style="background-image:url('images/whale-dining.svg')"></div>
+    <div class="split-copy">
+      <div class="eyebrow" style="color:#8e2737">Eat • Drink • Play</div>
+      <h2 class="section-title">Welcome to The Whale</h2>
+      <hr class="small-rule">
+      <p>An upscale neighborhood restaurant inspired by the excitement and glamour of classic gaming culture. The space combines polished details, plush seating and a lively bar with a modern American menu.</p>
+      <p>Join us in Logan Square for dinner, cocktails, weekend brunch and celebrations.</p>
+      <div><a class="btn" href="menu.html">Explore the Menu</a></div>
+    </div>
+  </section>
+
+  <section class="split">
+    <div class="split-copy dark">
+      <div class="eyebrow">A Logan Square destination</div>
+      <h2 class="section-title">Raise the Stakes</h2>
+      <hr class="small-rule">
+      <p>From blue velvet seats and glowing brass details to the dramatic bar, The Whale is designed to feel memorable from the moment you walk in.</p>
+      <div><a class="btn outline" href="contact.html">Find Us</a></div>
+    </div>
+    <div class="split-image" style="background-image:url('images/whale-bar.svg')"></div>
+  </section>
+
+  <section class="cards">
+    <div class="eyebrow" style="color:#8e2737">Discover</div>
+    <h2 class="section-title">Eat, Drink & Gather</h2>
+    <div class="card-grid">
+      <a class="card" href="menu.html"><img src="images/food-card.svg" alt="Dinner at The Whale"><h3>Dinner</h3></a>
+      <a class="card open-reservation" href="#"><img src="images/lounge-card.svg" alt="Restaurant lounge"><h3>Reservations</h3></a>
+      <a class="card" href="contact.html"><img src="images/bar-card.svg" alt="Bar interior"><h3>Visit Us</h3></a>
+    </div>
+  </section>
+</main>
+
+<section class="newsletter">
+  <h2>Stay In The Know</h2>
+  <p>Receive news and updates right in your inbox.</p>
+  <form class="newsletter-form" id="newsletterForm">
+    <input type="email" placeholder="Email Address" required>
+    <button type="submit">Subscribe</button>
+  </form>
+  <div class="form-message" id="newsletterMessage"></div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-brand">THE WHALE</div>
+  <p>2427 N. MILWAUKEE AVE. | CHICAGO, IL | (773) 825-2900</p>
+</footer>
+
+<div class="modal" id="reservationModal">
+  <div class="modal-box">
+    <button class="close-modal" aria-label="Close">×</button>
+    <h2>Make a Reservation</h2>
+    <form class="reserve-form" id="reserveForm">
+      <label class="full">Name<input id="guestName" type="text" required></label>
+      <label>Guests<select required><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+      <label>Date<input type="date" required></label>
+      <label class="full">Time<select required><option>5:00 PM</option><option>6:30 PM</option><option>8:00 PM</option><option>9:30 PM</option></select></label>
+      <button class="btn full" type="submit">Request Table</button>
+    </form>
+    <div class="form-message" id="reserveMessage"></div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
